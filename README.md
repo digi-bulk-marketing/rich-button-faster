@@ -1,9 +1,14 @@
 # Rich Button Faster
 
-- Rebranding ID: 67c597cb720556dfd5389cde
-- User ID: 66eab0ce45d5f683bbe3f86f
-- App name: Rich Button Faster
-- Product name: Button Sender
+Rich Button Faster by Rich Button Faster.
 
-App logo: https://api.digibulkmarketing.com/media/rebranding/rich-button-faster/logo.png
-![App Logo](https://api.digibulkmarketing.com/media/rebranding/rich-button-faster/logo.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/rich-button-faster/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **Rich Button Faster** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/rich-button-faster/releases/latest) and reinstall.
